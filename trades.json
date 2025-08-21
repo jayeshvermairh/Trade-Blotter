@@ -1,0 +1,57 @@
+[
+    {
+        "Side": "Buy",
+        "Product": "10ppm Crk",
+        "Tenor": "Q3'26/Q4'26",
+        "Entry": 0.05,
+        "Size": 100.0,
+        "Current": 0.13,
+        "PnL": 8000.0,
+        "Action": "",
+        "TradeId": "b75a7be7-a2d3-4ccf-bd78-6f9b4266454f"
+    },
+    {
+        "Side": "Sell",
+        "Product": "EBOB",
+        "Tenor": "SEP/OCT",
+        "Entry": 42.25,
+        "Size": 5.0,
+        "Current": 40.5,
+        "PnL": 8750.0,
+        "Action": "",
+        "TradeId": "0c51ba81-8199-4acb-9efc-95979fe1badb"
+    },
+    {
+        "Side": "Sell",
+        "Product": "EBOB Crk",
+        "Tenor": "SEP/OCT",
+        "Entry": 4.78,
+        "Size": 50.0,
+        "Current": 4.46,
+        "PnL": 16000.0,
+        "Action": "",
+        "TradeId": "59cbb389-9d48-454e-a819-ab8b13901553"
+    },
+    {
+        "Side": "Sell",
+        "Product": "Regrade (JET v 10ppm)",
+        "Tenor": "Q1",
+        "Entry": -0.4,
+        "Size": 75.0,
+        "Current": -0.53,
+        "PnL": 9750.0,
+        "Action": "",
+        "TradeId": "c73f8ed9-ba0b-4571-be5c-fac4889445a2"
+    },
+    {
+        "Side": "Sell",
+        "Product": "VIS (180 v 380)",
+        "Tenor": "Q1",
+        "Entry": 13.0,
+        "Size": 25.0,
+        "Current": 12.75,
+        "PnL": 6250.0,
+        "Action": "",
+        "TradeId": "09fe8bc8-7229-4d31-8863-4504e5fe449b"
+    }
+]
